@@ -73,7 +73,7 @@ function InstagramPage() {
                       e.currentTarget.onerror = null;
                       e.currentTarget.src = DEFAULT_INSTAGRAM_AVATAR;
                     }}
-                    className="size-full object-contain p-1"
+                    className="size-full object-cover"
                   />
                 </div>
               </div>
