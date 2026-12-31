@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120" role="img" aria-label="Decathlon">
+  <rect width="360" height="120" fill="#ffffff"/>
+  <rect x="24" y="28" width="312" height="64" rx="4" fill="#3643BA"/>
+  <text x="180" y="72" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="38" letter-spacing="3.5">DECATHLON</text>
+</svg>
