@@ -123,7 +123,7 @@ function InstagramPage() {
             href="https://instagram.com/amdavad.media"
             target="_blank"
             rel="noreferrer"
-            className="btn-shine-fx inline-flex items-center gap-2 px-7 py-3.5 bg-primary text-primary-foreground text-xs font-bold uppercase tracking-widest hover:bg-white transition-colors shrink-0"
+            className="btn-shine-fx inline-flex items-center gap-2 px-7 py-3.5 rounded-md bg-primary text-primary-foreground text-xs font-bold uppercase tracking-widest hover:bg-[#a37305] hover:text-white transition-colors shrink-0"
           >
             <Instagram className="size-4" /> Follow the Network <ExternalLink className="size-3.5" />
           </a>
