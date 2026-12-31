@@ -131,26 +131,33 @@ function About() {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-7 gap-4">
-            {clientsList.map((client) => (
-              <div
-                key={client.name}
-                className="group flex flex-col items-center gap-3"
-                title={client.name}
-              >
-                <div className="w-full aspect-square bg-white rounded-sm p-3 border border-white/10 group-hover:border-primary card-lift flex items-center justify-center overflow-hidden">
-                  <img
-                    src={client.logo}
-                    alt={`${client.name} logo`}
-                    loading="lazy"
-                    className="size-full object-contain transition-transform duration-500 group-hover:scale-110"
-                  />
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-5">
+            {clientsList.map((client) => {
+              const isSvg = client.logo.endsWith(".svg");
+              return (
+                <div
+                  key={client.name}
+                  className="group flex flex-col items-center gap-2.5"
+                  title={client.name}
+                >
+                  <div className="w-full aspect-[4/3] bg-white rounded-lg p-3 border border-[#cfc8ba] group-hover:border-primary card-lift flex items-center justify-center overflow-hidden">
+                    <img
+                      src={client.logo}
+                      alt={`${client.name} logo`}
+                      loading="lazy"
+                      className={`max-h-[82%] max-w-[86%] object-contain object-center transition-transform duration-500 ${
+                        isSvg
+                          ? "group-hover:scale-105"
+                          : "scale-[1.22] mix-blend-multiply group-hover:scale-[1.32]"
+                      }`}
+                    />
+                  </div>
+                  <span className="text-[10px] uppercase tracking-widest text-white/60 group-hover:text-primary transition-colors text-center font-bold leading-tight">
+                    {client.name}
+                  </span>
                 </div>
-                <span className="text-[10px] uppercase tracking-widest text-white/55 group-hover:text-primary transition-colors text-center font-bold">
-                  {client.name}
-                </span>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

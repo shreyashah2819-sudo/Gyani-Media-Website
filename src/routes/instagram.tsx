@@ -101,7 +101,7 @@ function InstagramPage() {
                 </p>
               )}
 
-              <span className="btn-shine-fx mt-8 w-full py-3 bg-primary text-primary-foreground text-[11px] font-bold uppercase tracking-widest inline-flex items-center justify-center gap-2 group-hover:bg-white transition-colors">
+              <span className="btn-shine-fx mt-8 w-full py-3 rounded-md bg-primary text-primary-foreground text-[11px] font-bold uppercase tracking-widest inline-flex items-center justify-center gap-2 group-hover:bg-[#a37305] group-hover:text-white transition-colors">
                 <Instagram className="size-4" /> Visit on Instagram{" "}
                 <ExternalLink className="size-3.5" />
               </span>

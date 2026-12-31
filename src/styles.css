@@ -358,6 +358,8 @@ main a.bg-brand-orange:hover,
 main a.bg-brand-orange:focus-visible,
 main button.bg-brand-orange:hover,
 main button.bg-brand-orange:focus-visible,
+main a:hover > span.bg-primary,
+main a:focus-visible > span.bg-primary,
 nav a.bg-primary:hover,
 nav a.bg-primary:focus-visible {
   background-color: #a37305 !important;
